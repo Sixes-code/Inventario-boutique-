@@ -1,0 +1,6 @@
+{
+  "name": "INVENTARIO BOUTIQUE",
+  "description": "Application francophone complète de gestion commerciale, d'inventaire, de ventes, d'achats, de dépenses et de trésorerie en francs CFA (FCFA).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
